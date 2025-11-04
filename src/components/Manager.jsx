@@ -130,9 +130,9 @@ const Manager = () => {
 
             <div className=" bg-cyan-900  p-3 md:mycontainer min-h-[88.2vh] overflow-auto ">
                 <h1 className='text-4xl font-bold text-center'>
-                    <span className="text-green-500">&lt;</span>
+                    <span className="text-green-400">&lt;</span>
                     Data
-                    <span className='text-green-500'>OP/&gt;</span> 
+                    <span className='text-green-400'>OP/&gt;</span> 
                 </h1>
                 <p className='text-green-400 text-lg text-center'>YOUR DATA MANAGER</p>
                 <div className=' flex flex-col p-4 gap-8 text-black items-center'>

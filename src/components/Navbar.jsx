@@ -7,7 +7,7 @@ const Navbar = () => {
         <nav className='bg-black text-white h-fit  '>
             <div className=" mycontainer md:flex justify-between items-center px-2 py-13 h-0 m-0 p-0  ">
 
-                <div className='logo font-bold text-4xl text-center M-6 border-2 '>
+                <div className='logo font-bold text-4xl text-center M-6 '>
 
                     <span className="text-green-400">&lt;</span>
                     Data
